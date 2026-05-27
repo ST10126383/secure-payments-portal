@@ -8,7 +8,7 @@
   "dependencies": {
     "argon2": "^0.31.2",
     "cors": "^2.8.6",
-    "express": "^4.22.1",
+    "express": "^5.2.1",
     "express-rate-limit": "^7.5.1",
     "helmet": "^8.1.0",
     "jsonwebtoken": "^9.0.3",
